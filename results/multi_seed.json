@@ -1,0 +1,38 @@
+[
+  {
+    "seed": 7,
+    "ic_oos": 0.07657264678191453,
+    "taker_forecast (2 bps taker fee)": -420.5481244626692,
+    "taker_forecast (0 fee, upper bound)": 509.60950553733096,
+    "maker_both_sides (0 bps)": -16543.690705929832,
+    "maker_with_forecast_skew (0 bps)": -10268.524087898679,
+    "maker_breakeven_rebate_bps": -0.4232129862303592
+  },
+  {
+    "seed": 8,
+    "ic_oos": 0.07608201166656062,
+    "taker_forecast (2 bps taker fee)": -688.4273599999281,
+    "taker_forecast (0 fee, upper bound)": 627.4000000000724,
+    "maker_both_sides (0 bps)": -16417.001317699556,
+    "maker_with_forecast_skew (0 bps)": -10604.550147645738,
+    "maker_breakeven_rebate_bps": -0.406794609254132
+  },
+  {
+    "seed": 9,
+    "ic_oos": 0.09950148346548819,
+    "taker_forecast (2 bps taker fee)": -1059.7214299998755,
+    "taker_forecast (0 fee, upper bound)": 895.7500000001255,
+    "maker_both_sides (0 bps)": -20242.437973899403,
+    "maker_with_forecast_skew (0 bps)": -12413.591465026899,
+    "maker_breakeven_rebate_bps": -0.47464332401035564
+  },
+  {
+    "seed": 11,
+    "ic_oos": 0.09461754567317866,
+    "taker_forecast (2 bps taker fee)": -1164.3959599998886,
+    "taker_forecast (0 fee, upper bound)": 684.2000000001117,
+    "maker_both_sides (0 bps)": -19014.91998223888,
+    "maker_with_forecast_skew (0 bps)": -11598.565442209403,
+    "maker_breakeven_rebate_bps": -0.4494369831124946
+  }
+]

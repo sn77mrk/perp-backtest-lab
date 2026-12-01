@@ -1,0 +1,145 @@
+{
+  "config": {
+    "days": 4.0,
+    "seed": 7,
+    "horizon_s": 30,
+    "train_frac": 0.4,
+    "enter_bps": 0.8697609003792885,
+    "skew_bps": 0.5698770756614294
+  },
+  "model": {
+    "in_sample": {
+      "r2_oos": 0.009742748688388758,
+      "ic": 0.0987053630173599,
+      "n": 138240
+    },
+    "out_of_sample": {
+      "r2_oos": 0.0037215342428571496,
+      "ic": 0.0681291369639326,
+      "n": 207330
+    },
+    "coef": {
+      "ofi_5": 2.0472993086526885,
+      "ofi_20": -1.7121847700645103,
+      "ofi_60": 0.7491218686693771,
+      "book_imb": -0.09605935919985183,
+      "micro_dev_bps": 5.0464012112594885
+    }
+  },
+  "strategies": {
+    "taker_forecast (2 bps taker fee)": {
+      "total_pnl": -2250.9764059097356,
+      "sharpe_ann": -96.88059014253508,
+      "max_drawdown": -2265.961095909732,
+      "fills": 1119,
+      "volume": 559.5,
+      "inventory_pnl": 1376.5999999999785,
+      "execution_pnl": -40.54999999973552,
+      "fees": -3593.9463700000006,
+      "funding": 6.919964090022832,
+      "max_abs_pos": 0.5,
+      "identity_error_usd": 1.3642420526593924e-12,
+      "ci95_mean_pnl_per_min": [
+        -0.7994844593234873,
+        -0.490202952878334
+      ]
+    },
+    "taker_forecast (0 fee, upper bound)": {
+      "total_pnl": 1342.9699640902659,
+      "sharpe_ann": 60.50310710961338,
+      "max_drawdown": -125.69999999998981,
+      "fills": 1119,
+      "volume": 559.5,
+      "inventory_pnl": 1376.5999999999785,
+      "execution_pnl": -40.54999999973552,
+      "fees": 0.0,
+      "funding": 6.919964090022832,
+      "max_abs_pos": 0.5,
+      "identity_error_usd": 0.0,
+      "ci95_mean_pnl_per_min": [
+        0.2594281111928686,
+        0.5198751805852007
+      ]
+    },
+    "maker_both_sides (0 bps)": {
+      "total_pnl": -36659.09370895072,
+      "sharpe_ann": -491.53806807798816,
+      "max_drawdown": -36685.538708950626,
+      "fills": 217700,
+      "volume": 21770.0,
+      "inventory_pnl": -3873.184999999856,
+      "execution_pnl": -32747.055000010005,
+      "fees": 0.0,
+      "funding": -38.853708935982866,
+      "max_abs_pos": 0.9999999999999999,
+      "fill_ratio": 0.5756518060182981,
+      "identity_error_usd": 4.874891601502895e-09,
+      "ci95_mean_pnl_per_min": [
+        -11.277586936914503,
+        -9.902975874131227
+      ]
+    },
+    "maker_with_forecast_skew (0 bps)": {
+      "total_pnl": -24934.8287939752,
+      "sharpe_ann": -338.00181975839763,
+      "max_drawdown": -24966.5987939752,
+      "fills": 173110,
+      "volume": 17311.0,
+      "inventory_pnl": 2719.340000000102,
+      "execution_pnl": -27686.470000008005,
+      "fees": 0.0,
+      "funding": 32.30120603407723,
+      "max_abs_pos": 0.9999999999999999,
+      "fill_ratio": 0.560280933423957,
+      "identity_error_usd": 1.3715180102735758e-09,
+      "ci95_mean_pnl_per_min": [
+        -7.935682720556274,
+        -6.461823446489281
+      ]
+    }
+  },
+  "fee_sweep": [
+    {
+      "maker_fee_bps": -1.5,
+      "total_pnl": 58476.757042529396
+    },
+    {
+      "maker_fee_bps": -1.0,
+      "total_pnl": 30672.895097025325
+    },
+    {
+      "maker_fee_bps": -0.75,
+      "total_pnl": 16770.96412427609
+    },
+    {
+      "maker_fee_bps": -0.5,
+      "total_pnl": 2869.0331515261646
+    },
+    {
+      "maker_fee_bps": -0.25,
+      "total_pnl": -11032.8978212243
+    },
+    {
+      "maker_fee_bps": 0.0,
+      "total_pnl": -24934.8287939752
+    },
+    {
+      "maker_fee_bps": 0.5,
+      "total_pnl": -52738.69073947058
+    }
+  ],
+  "funding_carry": {
+    "funding_income": -111.62567209353739,
+    "fees": 200.0,
+    "net": -311.6256720935374,
+    "days": 4.0,
+    "annualised_net_pct": -28.435842578535286
+  },
+  "funding_carry_365d": {
+    "funding_income": 12860.277727430866,
+    "fees": 200.0,
+    "net": 12660.277727430866,
+    "days": 365.0,
+    "annualised_net_pct": 12.660277727430866
+  }
+}
