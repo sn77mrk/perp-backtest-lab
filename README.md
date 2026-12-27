@@ -1,5 +1,7 @@
 # perp-backtest-lab
 
+[![ci](https://github.com/sn77mrk/perp-backtest-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/sn77mrk/perp-backtest-lab/actions/workflows/ci.yml)
+
 Market-microstructure research and backtesting toolkit for **perpetual futures** (crypto-style order book, aggressive flow and
 8-hour funding), written in Python with NumPy and pandas. It covers the full loop a quant research task needs:
 data -> features -> forecast with a proper train/test split -> event-driven backtest with fees, funding and queue-based
